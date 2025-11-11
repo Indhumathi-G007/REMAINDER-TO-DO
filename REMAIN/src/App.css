@@ -1,0 +1,197 @@
+/* ---------- GLOBAL STYLES ---------- */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f2f5f9;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- NAVBAR ---------- */
+nav {
+  background: linear-gradient(black);
+
+  color: white;
+  padding: 12px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  margin-right: 20px;
+  transition: 0.2s;
+}
+
+nav a:hover {
+  color: #ffdd57;
+}
+
+nav button {
+  background-color: white;
+  color: #d91515;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background-color: #e6efff;
+}
+
+/* ---------- LOGIN PAGE ---------- */
+.login-container {
+  background: white;
+  width: 360px;
+  margin: 100px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #af1c80;
+}
+
+.login-container input {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+.login-container button {
+  width: 95%;
+  background: green;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background: black;
+}
+
+/* ---------- TODO CONTAINER ---------- */
+.todo-container {
+  background: white;
+  width: 80%;
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.todo-container h2 {
+  color:rgb(179, 18, 131);
+  margin-bottom: 15px;
+}
+
+/* ---------- INPUT AREA ---------- */
+.todo-input {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.todo-input input {
+  width: 70%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+.todo-input button {
+  background-color:blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-left: 10px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.todo-input button:hover {
+  background-color: green;
+}
+
+/* ---------- TASK ITEM ---------- */
+.todo-item {
+  background: #f3f8ff;
+  border: 1px solid #dbe7ff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+.todo-item:hover {
+  background: #e7f1ff;
+}
+
+.todo-item span.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.todo-item button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.todo-item button:hover {
+  background: green;
+}
+
+/* ---------- HISTORY ---------- */
+.history-container {
+  background: white;
+  width: 80%;
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.history-buttons {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.history-buttons button {
+  background-color: gray;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  margin: 0 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.history-buttons button:disabled {
+  background-color: green;
+}
